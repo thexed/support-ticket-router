@@ -1,0 +1,161 @@
+text,actual,predicted,confidence,evidence,decision
+How do I locate my card?,card_arrival,card_linking,0.7297277643296977,True,auto_route
+"I still have not received my new card, I ordered over a week ago.",card_arrival,card_arrival,0.6517936175298121,True,auto_route
+I ordered a card but it has not arrived. Help please!,card_arrival,card_arrival,0.43546884090976806,True,auto_route
+Is there a way to know when my card will arrive?,card_arrival,card_arrival,0.4618149116274687,True,auto_route
+My card has not arrived yet.,card_arrival,card_arrival,0.5685716860792355,True,auto_route
+When will I get my card?,card_arrival,card_arrival,0.5332053509872676,True,auto_route
+Do you know if there is a tracking number for the new card you sent me?,card_arrival,card_arrival,0.6411409696731742,True,auto_route
+i have not received my card,card_arrival,card_arrival,0.4708243954110339,True,auto_route
+still waiting on that card,card_arrival,card_arrival,0.5358220713685237,True,auto_route
+Is it normal to have to wait over a week for my new card?,card_arrival,card_arrival,0.6090020416987533,True,auto_route
+How do I track my card?,card_arrival,card_arrival,0.44314548217245087,True,auto_route
+How long does a card delivery take?,card_arrival,card_arrival,0.5027525826889435,True,auto_route
+I still don't have my card after 2 weeks.  What should I do?,card_arrival,card_arrival,0.5767819518529428,True,auto_route
+still waiting on my new card,card_arrival,card_arrival,0.668962137358694,True,auto_route
+I am still waiting for my card after 1 week.  Is this ok?,card_arrival,card_arrival,0.5549551546623798,True,auto_route
+"I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",card_arrival,card_arrival,0.4491775229116355,True,auto_route
+I've been waiting longer than expected for my card.,card_arrival,card_arrival,0.45752130101964683,True,auto_route
+Why hasn't my card been delivered?,card_arrival,card_arrival,0.6733419971796155,True,auto_route
+Where is my new card? I have been waiting a week!,card_arrival,card_arrival,0.65112194921278,True,auto_route
+My card still hasn't arrived after 2 weeks. Is it lost?,card_arrival,card_arrival,0.6979668243494986,True,auto_route
+"I did not get my card yet, is it lost?",card_arrival,card_arrival,0.4896948692488457,True,auto_route
+Status of the card I ordered.,card_arrival,card_arrival,0.5376915061040679,True,auto_route
+How long should my new card take to arrive?,card_arrival,card_arrival,0.6348398180904316,True,auto_route
+I ordered my card 2 weeks ago and it still isn't here? What do I do?,card_arrival,card_arrival,0.6200187214279349,True,auto_route
+"My card has not arrived yet, where is it?",card_arrival,card_arrival,0.5753429391554824,True,auto_route
+What is the tracking number for my card that was mailed?,card_arrival,card_arrival,0.5646795328112906,True,auto_route
+I think something went wrong with my card delivery as I haven't received it yet.,card_arrival,card_arrival,0.5768297780237907,True,auto_route
+"I'm still waiting for delivery of my new card, why is it taking so long?",card_arrival,card_arrival,0.6530298104825051,True,auto_route
+"I ordered a card a week ago, and it's still not here. What do I do?",card_arrival,card_arrival,0.5187139946757412,True,auto_route
+i want to track the card you sent,card_arrival,card_arrival,0.701547714795657,True,auto_route
+My card hasn't arrived yet.,card_arrival,card_arrival,0.7664744496621883,True,auto_route
+I was expecting my new card and am wondering why I haven't received it yet?,card_arrival,card_arrival,0.6275408175326646,True,auto_route
+How do I know when my card will arrive?,card_arrival,card_linking,0.38948992294949936,True,auto_route
+I'm still waiting on my card to be delivered.,card_arrival,card_arrival,0.6049700808198591,True,auto_route
+Does the card you sent have a way to track to it?,card_arrival,card_arrival,0.6474825539252759,True,auto_route
+I ordered a card and I still haven't received it. It's been two weeks. What can I do?,card_arrival,card_arrival,0.5824900652632237,True,auto_route
+"I'm starting to think my card is lost because it still hasn't arrived, can you help?",card_arrival,card_arrival,0.616043337202399,True,auto_route
+Is there tracking info available?,card_arrival,card_arrival,0.38959490330605706,True,auto_route
+What is the tracking number for the card you sent?,card_arrival,card_arrival,0.6714240595283572,True,auto_route
+Where is the tracking number for the card you sent me?,card_arrival,card_arrival,0.7544952252198969,True,auto_route
+Why won't my card show up on the app?,card_linking,card_linking,0.4375053565816716,True,auto_route
+I would like to reactivate my card.,card_linking,card_linking,0.5486697415060859,True,auto_route
+Where do I link the new card?,card_linking,card_linking,0.7188461068525134,True,auto_route
+"I have received my card, can you help me put it in the app?",card_linking,card_linking,0.5532163845241627,True,auto_route
+How do I link a card that I already have?,card_linking,card_linking,0.7344689267012215,True,auto_route
+"I received my new card, but I don't see it in the app anywhere.  What do I do?",card_linking,card_linking,0.5484359704222019,True,auto_route
+How do I re-add a card to the app?,card_linking,card_linking,0.7434103908067679,True,auto_route
+How do I add the card to my account?,card_linking,card_linking,0.5845593448402442,True,auto_route
+Can I put my old card back into the system? I just found it/,card_linking,card_linking,0.5946682762404264,True,auto_route
+"I have one of your cards already, how do I link it?",card_linking,card_linking,0.6381527731937042,True,auto_route
+How do I link a new card?,card_linking,card_linking,0.7741363908272576,True,auto_route
+Can I link an existing card?,card_linking,card_linking,0.5238646606372278,True,auto_route
+How do I link one your card if I have one already?,card_linking,card_linking,0.6370644792513346,True,auto_route
+How do I add a card to the app?,card_linking,card_linking,0.7830883552640385,True,auto_route
+Can I link my new card?,card_linking,card_linking,0.6392677281681111,True,auto_route
+"Hello, I found the card I misplaced and I need to reactive it, how do I do that?",card_linking,card_linking,0.6932623108533843,True,auto_route
+Can you tell me how to link one of your cards that I already have?,card_linking,card_linking,0.4478475102327458,True,auto_route
+How do I view the card I received in the app?,card_linking,card_linking,0.7793731767883457,True,auto_route
+Where on the website do I go to link my card?,card_linking,card_linking,0.6830991225571585,True,auto_route
+"I found my card, can I add it to the app?",card_linking,card_linking,0.7875160255952817,True,auto_route
+How do I link to my credit card with you?,card_linking,card_linking,0.5826258942723944,True,auto_route
+I've received my card so now I need to know how to sync it to the app.,card_linking,card_linking,0.5511785783487918,True,auto_route
+"I found my card, I would like to reactivate it.",card_linking,card_linking,0.6917805521636984,True,auto_route
+How do I link this new card?,card_linking,card_linking,0.8014471623924904,True,auto_route
+Can I reactivate my lost card that I found this morning in my jacket pocket?,card_linking,card_linking,0.6493876574615648,True,auto_route
+how do I link an already existing card?,card_linking,card_linking,0.6617178789396899,True,auto_route
+The app doesn't show the card I received.,card_linking,card_linking,0.5345838334456576,True,auto_route
+how do I link a card I already have?,card_linking,card_linking,0.7696850808057428,True,auto_route
+I would like to link my card. How do I do it?,card_linking,card_linking,0.8045820604506715,True,auto_route
+Can you please show me where I can find the location to link my card?,card_linking,card_linking,0.5187687961649924,True,auto_route
+Where do I go if I want to link my new card?,card_linking,card_linking,0.7132221837007794,True,auto_route
+Is there a way to make my old card usable with the app?,card_linking,card_linking,0.4206772473741418,True,auto_route
+Can I reactivate a card I thought I lost?,card_linking,card_linking,0.6756356358648321,True,auto_route
+How do I link my card,card_linking,card_linking,0.838739231821544,True,auto_route
+Where do I need to go in the app to enter my card info?,card_linking,card_linking,0.6782409515543898,True,auto_route
+I have found my lost or stolen card. Is there a way I can link the card with my account through my app again?,card_linking,card_linking,0.5137569070286444,True,auto_route
+"Could you help me reactivate my card? It was previously lost, but I found it this morning in my jacket.",card_linking,card_linking,0.6017247145546267,True,auto_route
+"I already have one of your cards, how do I link them?",card_linking,card_linking,0.6038658787702132,True,auto_route
+How do I link my replacement card?,card_linking,card_linking,0.8353622467598316,True,auto_route
+Can I link another card to my account?,card_linking,card_linking,0.5925028445858876,True,auto_route
+I need to know your exchange rates.,exchange_rate,exchange_rate,0.669348800679805,True,auto_route
+What exchange rates do you offer?,exchange_rate,exchange_rate,0.8334333740825135,True,auto_route
+How did you come up with your exchange rates?,exchange_rate,exchange_rate,0.6890293509294003,True,auto_route
+Where do you guys acquire your exchange rate?,exchange_rate,exchange_rate,0.7882166192806536,True,auto_route
+How do I find the exchange rate?,exchange_rate,exchange_rate,0.6937851313103126,True,auto_route
+What are your international exchange rates?,exchange_rate,exchange_rate,0.8267750911254663,True,auto_route
+How often do your exchange rates change,exchange_rate,exchange_rate,0.9026789160281511,True,auto_route
+Please advise what is the exchange rate,exchange_rate,exchange_rate,0.8449606664409753,True,auto_route
+How are exchange rates calculated?,exchange_rate,exchange_rate,0.7158039513625992,True,auto_route
+what are exchange rates based on,exchange_rate,exchange_rate,0.752852685821126,True,auto_route
+what are exchange rates,exchange_rate,exchange_rate,0.7815450964167187,True,auto_route
+What are the most current exchange rates?,exchange_rate,exchange_rate,0.7464540766623767,True,auto_route
+Can you explain your exchange rate policy to me?,exchange_rate,exchange_rate,0.6680027282304403,True,auto_route
+Is it a good time to exchange?,exchange_rate,exchange_rate,0.28229821556522583,True,review
+What is the exchange rate like on this app?,exchange_rate,exchange_rate,0.7504215990587888,True,auto_route
+Do you have a list of exchange rates?,exchange_rate,exchange_rate,0.5956215766316119,True,auto_route
+Can you tell me where you get your exchange rates?,exchange_rate,exchange_rate,0.614717418940219,True,auto_route
+Will I get a curreng foreign exchange rate?,exchange_rate,exchange_rate,0.6106241050895189,True,auto_route
+What currencies is an exchange rate calculated in?,exchange_rate,exchange_rate,0.6528888791304217,True,auto_route
+Where do you get your exchange rates from?,exchange_rate,exchange_rate,0.7398040997227084,True,auto_route
+What is the base of the exchange rates?,exchange_rate,exchange_rate,0.7817692687806131,True,auto_route
+What exchange rate do you use?,exchange_rate,exchange_rate,0.765377928676207,True,auto_route
+The exchange rates are?,exchange_rate,exchange_rate,0.8757043657125962,True,auto_route
+What do you base your exchange rates on?,exchange_rate,exchange_rate,0.8637938037263919,True,auto_route
+What foreign exchange rate will you use?,exchange_rate,exchange_rate,0.7023097960527511,True,auto_route
+How much will I get with the exchange rate?,exchange_rate,exchange_rate,0.7026169328455518,True,auto_route
+The exchange rate would be?,exchange_rate,exchange_rate,0.8196135768868446,True,auto_route
+What is the exchange rate like?,exchange_rate,exchange_rate,0.8484884211322077,True,auto_route
+How do your exchange rates work?,exchange_rate,exchange_rate,0.8417912894165253,True,auto_route
+what is the exchange rate?,exchange_rate,exchange_rate,0.8787447536551615,True,auto_route
+Where did your guys exchange rates come from?,exchange_rate,exchange_rate,0.5557718376717239,True,auto_route
+How are you determining your exchange rates?,exchange_rate,exchange_rate,0.8461379455813802,True,auto_route
+I'm trying to figure out the current exchange rate.,exchange_rate,exchange_rate,0.5036571633787259,True,auto_route
+From where are you getting your exchange rates?,exchange_rate,exchange_rate,0.7295407405385435,True,auto_route
+Can you tell me the foreign exchange rate?,exchange_rate,exchange_rate,0.6214419545755477,True,auto_route
+why do your exchange rates change,exchange_rate,exchange_rate,0.8653075431697037,True,auto_route
+What kind of foreign exchange rate will I get when I exchange my money?,exchange_rate,exchange_rate,0.6752198133131229,True,auto_route
+What is my foreign exchange rate?,exchange_rate,exchange_rate,0.7201129509199581,True,auto_route
+when does the rate get determined,exchange_rate,exchange_rate,0.38525936405788686,True,auto_route
+What is the current exchange rate for me?,exchange_rate,exchange_rate,0.6290010845521701,True,auto_route
+My statement has a dollar I have been charged showing up on it.,extra_charge_on_statement,extra_charge_on_statement,0.6423379236739309,True,auto_route
+Why is there a fee for an extra pound in my statement?,extra_charge_on_statement,extra_charge_on_statement,0.8993646590105461,True,auto_route
+I'm not okay with this fee on my statement.,extra_charge_on_statement,extra_charge_on_statement,0.6972980297341332,True,auto_route
+Why is there an extra dollar charged to my account?,extra_charge_on_statement,extra_charge_on_statement,0.8002415866510643,True,auto_route
+There is a fee I don't recognize on my statement.,extra_charge_on_statement,extra_charge_on_statement,0.7649633711959763,True,auto_route
+I would like a refund on the extra pound I was charged.,extra_charge_on_statement,extra_charge_on_statement,0.643909059468069,True,auto_route
+Can you explain what this random $1 charge is?,extra_charge_on_statement,extra_charge_on_statement,0.5471756415968891,True,auto_route
+What is this $1 charge on my statement?,extra_charge_on_statement,extra_charge_on_statement,0.8590614731526272,True,auto_route
+Why does my statement have these extra charges?,extra_charge_on_statement,extra_charge_on_statement,0.7373436276279393,True,auto_route
+"I do not remember purchasing anything for 1£, and it is on my statement. Can you please tell me what that is about?",extra_charge_on_statement,extra_charge_on_statement,0.5151647775923189,True,auto_route
+I can see an extra 1£ charge on my app. Why did you charge me extra?,extra_charge_on_statement,extra_charge_on_statement,0.7919017870877499,True,auto_route
+Can you tell me why I noticed a $1 charge on my statement?,extra_charge_on_statement,extra_charge_on_statement,0.7527787073372706,True,auto_route
+When will the $1 transaction be credited to me?,extra_charge_on_statement,card_arrival,0.39923100262407335,True,auto_route
+Where did this fee come from?,extra_charge_on_statement,extra_charge_on_statement,0.4380937010749903,True,auto_route
+"I noticed an extra $1 charge on my statement, can you tell me why that is?",extra_charge_on_statement,extra_charge_on_statement,0.8484283935428923,True,auto_route
+There is an extra $1 charge,extra_charge_on_statement,extra_charge_on_statement,0.8850600237115581,True,auto_route
+I need information about an extra €1 fee in my statement.,extra_charge_on_statement,extra_charge_on_statement,0.8296859301211816,True,auto_route
+Why is there an extra 1 pound charge on my card?,extra_charge_on_statement,extra_charge_on_statement,0.8679498021203127,True,auto_route
+Why are there so many fees on my statement?,extra_charge_on_statement,extra_charge_on_statement,0.7538333964219027,True,auto_route
+What would be the reason there's an extra fee on my statement?,extra_charge_on_statement,extra_charge_on_statement,0.8067854068015288,True,auto_route
+Where did this 1 euro fee come from?,extra_charge_on_statement,extra_charge_on_statement,0.5172941348999628,True,auto_route
+I got a extra €1 fee in my statement,extra_charge_on_statement,extra_charge_on_statement,0.7680046492426936,True,auto_route
+I have a 1 euro fee on my statement.,extra_charge_on_statement,extra_charge_on_statement,0.8581608577052692,True,auto_route
+Why was I overcharged a pound!?,extra_charge_on_statement,extra_charge_on_statement,0.6632521922100274,True,auto_route
+"Something went wrong, I was charged an extra pound?",extra_charge_on_statement,extra_charge_on_statement,0.836241772204155,True,auto_route
+Where did the extra fee on my statement come from?,extra_charge_on_statement,extra_charge_on_statement,0.7282684502640968,True,auto_route
+There is an extra charge on my app that I was not told about or I was aware of!,extra_charge_on_statement,extra_charge_on_statement,0.7985260321454766,True,auto_route
+I am seeing an extra fee on my statement what is that for?,extra_charge_on_statement,extra_charge_on_statement,0.8613598051949873,True,auto_route
+What is this €1 fee in my statement?,extra_charge_on_statement,extra_charge_on_statement,0.7796949705893147,True,auto_route
+"I am a new customer, and I happened to look at my app and there is a charge I am not familiar with.  Could you tell me why the extra charge is there?",extra_charge_on_statement,extra_charge_on_statement,0.5275529262424982,True,auto_route
+For some reason my account's been charged an extra dollar.,extra_charge_on_statement,extra_charge_on_statement,0.6989021054952149,True,auto_route
+There is a transaction for $1 and I don't know why it was charged.,extra_charge_on_statement,extra_charge_on_statement,0.6722153455778103,True,auto_route
+"Can you help me with a weird charge?  It's a pound charge that never goes away from the statement view on the app I'm using.  It's not described as anything but ""Pending"", and that status has never changed during the last two days.",extra_charge_on_statement,extra_charge_on_statement,0.41136702250622736,True,auto_route
+What is the purpose of the extra fee that is showing up on my statement?,extra_charge_on_statement,extra_charge_on_statement,0.7112946085251494,True,auto_route
+"$1 extra has been charged on my statement, why is that?",extra_charge_on_statement,extra_charge_on_statement,0.8451718479109604,True,auto_route
+What is the extra  €1 fee in my statement,extra_charge_on_statement,extra_charge_on_statement,0.7996459346787942,True,auto_route
+"It's been two weeks, why has the transaction for $1.00 not been reversed?",extra_charge_on_statement,extra_charge_on_statement,0.39028819020918004,True,auto_route
+What is the €1 fee for?,extra_charge_on_statement,extra_charge_on_statement,0.6265958391118478,True,auto_route
+I'm quite confused as to what is going on. There is some odd extra pound charge on my statement in the app that's just listed as pending and doesn't go away since a couple days.,extra_charge_on_statement,extra_charge_on_statement,0.7069887131592595,True,auto_route
+Can you please check why I am having this extra fee on my statement.,extra_charge_on_statement,extra_charge_on_statement,0.7471273650736131,True,auto_route

@@ -1,0 +1,123 @@
+{
+  "class_counts": {
+    "train": {
+      "card_arrival": 122,
+      "card_linking": 111,
+      "exchange_rate": 90,
+      "extra_charge_on_statement": 131
+    },
+    "validation": {
+      "card_arrival": 31,
+      "card_linking": 28,
+      "exchange_rate": 22,
+      "extra_charge_on_statement": 33
+    },
+    "test": {
+      "card_arrival": 40,
+      "card_linking": 40,
+      "exchange_rate": 40,
+      "extra_charge_on_statement": 40
+    }
+  },
+  "baseline": {
+    "accuracy": 0.98125,
+    "macro_f1": 0.981244211176289,
+    "per_class_f1": {
+      "card_arrival": 0.9620253164556962,
+      "card_linking": 0.975609756097561,
+      "exchange_rate": 1.0,
+      "extra_charge_on_statement": 0.9873417721518988
+    },
+    "confusion_matrix": {
+      "card_arrival": {
+        "card_arrival": 38,
+        "card_linking": 2,
+        "exchange_rate": 0,
+        "extra_charge_on_statement": 0
+      },
+      "card_linking": {
+        "card_arrival": 0,
+        "card_linking": 40,
+        "exchange_rate": 0,
+        "extra_charge_on_statement": 0
+      },
+      "exchange_rate": {
+        "card_arrival": 0,
+        "card_linking": 0,
+        "exchange_rate": 40,
+        "extra_charge_on_statement": 0
+      },
+      "extra_charge_on_statement": {
+        "card_arrival": 1,
+        "card_linking": 0,
+        "exchange_rate": 0,
+        "extra_charge_on_statement": 39
+      }
+    }
+  },
+  "validation_policy": {
+    "threshold": 0.37,
+    "auto_routed": 113,
+    "reviewed": 1,
+    "coverage": 0.9912280701754386,
+    "routed_accuracy": 0.9911504424778761
+  },
+  "test_policy": {
+    "threshold": 0.37,
+    "auto_routed": 159,
+    "reviewed": 1,
+    "coverage": 0.99375,
+    "routed_accuracy": 0.9811320754716981
+  },
+  "test_threshold_sweep": [
+    {
+      "threshold": 0.35,
+      "auto_routed": 159,
+      "reviewed": 1,
+      "coverage": 0.99375,
+      "routed_accuracy": 0.9811320754716981
+    },
+    {
+      "threshold": 0.45,
+      "auto_routed": 146,
+      "reviewed": 14,
+      "coverage": 0.9125,
+      "routed_accuracy": 0.9931506849315068
+    },
+    {
+      "threshold": 0.55,
+      "auto_routed": 126,
+      "reviewed": 34,
+      "coverage": 0.7875,
+      "routed_accuracy": 0.9920634920634921
+    },
+    {
+      "threshold": 0.65,
+      "auto_routed": 90,
+      "reviewed": 70,
+      "coverage": 0.5625,
+      "routed_accuracy": 0.9888888888888889
+    },
+    {
+      "threshold": 0.75,
+      "auto_routed": 49,
+      "reviewed": 111,
+      "coverage": 0.30625,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.85,
+      "auto_routed": 11,
+      "reviewed": 149,
+      "coverage": 0.06875,
+      "routed_accuracy": 1.0
+    },
+    {
+      "threshold": 0.95,
+      "auto_routed": 0,
+      "reviewed": 160,
+      "coverage": 0.0,
+      "routed_accuracy": null
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support Ticket Router</title>
+<link rel="stylesheet" href="/style.css">
+<main>
+<header><h1>Support Ticket Router</h1><p>Classify banking support requests and review the confidence threshold.</p></header>
+<div class="workspace">
+<section><h2>Incoming ticket</h2>
+<form id="form"><label for="text">Customer message</label><textarea id="text" required maxlength="2000" rows="4"></textarea>
+<label for="threshold">Auto-route threshold <output id="thresholdValue" for="threshold">—</output></label>
+<input id="threshold" type="range" min="25" max="100" value="65">
+<button id="submit">Route ticket</button></form>
+<p>Try an example</p><div id="examples"></div>
+</section>
+<section aria-live="polite"><h2>Routing decision</h2><p id="status">Enter a message or choose an example.</p><div id="scores"></div></section>
+</div>
+<section class="evaluation"><h2>Held-out evaluation</h2><p id="evaluation">Loading the test results…</p><div id="sweep"></div></section>
+</main><script src="/app.js"></script>
+</html>
